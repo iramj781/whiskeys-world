@@ -9,7 +9,7 @@ const Home: React.FC = () => {
             <section className="relative rounded-3xl overflow-hidden bg-slate-900 text-white p-8 md:p-16 h-[500px] flex items-center">
                 <div className="absolute inset-0 opacity-40">
                     {/* Primary Hero Image - Whiskey by the lamp */}
-                    <img src="whiskey-lifestyle.jpg" alt="Whiskey the Persian cat at home in Lahore" className="w-full h-full object-cover" />
+                    <img src="/whiskey-lifestyle.jpg" alt="Whiskey the Persian cat at home in Lahore" className="w-full h-full object-cover" />
                 </div>
                 <div className="relative z-10 max-w-2xl">
                     <div className="inline-block px-3 py-1 bg-amber-600 text-[10px] font-bold uppercase tracking-widest rounded-full mb-4">Authority Cat Care</div>
@@ -60,7 +60,7 @@ const Home: React.FC = () => {
             {/* Featured Breed Highlight */}
             <section className="bg-amber-50 p-8 md:p-12 rounded-3xl flex flex-col md:flex-row items-center gap-12 border border-amber-100">
                 <div className="md:w-1/2">
-                    <img src="whiskey-majestic.jpg" alt="White Persian Cat Portrait" className="rounded-2xl shadow-2xl border-4 border-white transform -rotate-2" />
+                    <img src="/whiskey-majestic.jpg" alt="White Persian Cat Portrait" className="rounded-2xl shadow-2xl border-4 border-white transform -rotate-2" />
                 </div>
                 <div className="md:w-1/2">
                     <h2 className="text-3xl font-bold mb-6">Why Persian Cats?</h2>

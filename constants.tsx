@@ -8,15 +8,15 @@ export const WHISKEY_BIO = {
   personality: "Shy, calm, gentle",
   location: "Lahore, Pakistan",
   // Primary brand image (The majestic white close-up)
-  avatar: "whiskey-majestic.jpg"
+  avatar: "/whiskey-majestic.jpg"
 };
 
 export const WHISKEY_GALLERY = [
-  { url: "whiskey-majestic.jpg", alt: "Majestic close-up of Whiskey the White Persian cat", caption: "Whiskey's royal portrait." },
-  { url: "whiskey-sweater.jpg", alt: "Whiskey wearing a brown knitted sweater", caption: "Lahore winters call for cozy knits." },
-  { url: "whiskey-up.jpg", alt: "Whiskey looking up with golden eyes", caption: "Always curious, always gentle." },
-  { url: "whiskey-lifestyle.jpg", alt: "Whiskey sitting by a teal lamp", caption: "A quiet moment in his favorite corner." },
-  { url: "ginger-friend.jpg", alt: "Ginger Persian cat resting on a colorful rug", caption: "Whiskey's best friend, Ginger, enjoying a nap." },
+  { url: "/whiskey-majestic.jpg", alt: "Majestic close-up of Whiskey the White Persian cat", caption: "Whiskey's royal portrait." },
+  { url: "/whiskey-sweater.jpg", alt: "Whiskey wearing a brown knitted sweater", caption: "Lahore winters call for cozy knits." },
+  { url: "/whiskey-up.jpg", alt: "Whiskey looking up with golden eyes", caption: "Always curious, always gentle." },
+  { url: "/whiskey-lifestyle.jpg", alt: "Whiskey sitting by a teal lamp", caption: "A quiet moment in his favorite corner." },
+  { url: "/ginger-friend.jpg", alt: "Ginger Persian cat resting on a colorful rug", caption: "Whiskey's best friend, Ginger, enjoying a nap." },
 ];
 
 export const GUIDES: Guide[] = [

@@ -16,7 +16,7 @@ const MeetWhiskey: React.FC = () => {
                     <div className="relative">
                         <div className="absolute -top-4 -left-4 w-24 h-24 bg-amber-100 rounded-full z-0"></div>
                         {/* Using the Sweater Photo for personality */}
-                        <img src="whiskey-sweater.jpg" alt="Whiskey the Persian in a cozy sweater" className="relative z-10 rounded-2xl shadow-2xl w-full" />
+                        <img src="/whiskey-sweater.jpg" alt="Whiskey the Persian in a cozy sweater" className="relative z-10 rounded-2xl shadow-2xl w-full" />
                         <div className="absolute -bottom-6 -right-6 bg-white p-4 rounded-xl shadow-lg z-20 hidden md:block border border-slate-100">
                             <p className="text-xs font-bold text-amber-600 uppercase tracking-widest">Whiskey's Winter Look</p>
                             <p className="text-[10px] text-slate-400">Lahore, Jan 2024</p>
